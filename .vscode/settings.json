@@ -1,0 +1,11 @@
+{
+    "sqltools.connections": [
+        {
+            "previewLimit": 50,
+            "driver": "SQLite",
+            "name": "Telco-Churn",
+            "database": "${workspaceFolder:telcom-churn-analysis}/data/processed/telco.db"
+        }
+    ],
+    "sqltools.useNodeRuntime": true
+}
